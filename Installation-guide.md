@@ -1,14 +1,21 @@
 ## How to install Yucibot
 
-### Step 1: Install node.js
-Go to nodejs.org and follow the installing process
+### Step 1: Make a folder for the bot
+You can make it wherever you want it to be, just don't lose track of it.
 
-### Step 2: Install the Twitch tmi.js
-After installing node, open your cmd and type in this code:
+### Step 2: Install node.js
+Go to nodejs.org and follow the installing process. After you finish installing, open up your cmd, go to your project folder and type the following code to initialize node.js
+
+`npm init`
+
+You can name the things whatever your want it to be. 
+
+### Step 3: Install the Twitch tmi.js
+After initializing node, type in the following code:
 
 `npm i tmi.js --save`
 
-### Step 3: Fetch the repository
-You can download from the main repo page, or you can use the command line if you are on a VPS 
+### Step 4: Fetch the repository
+You can download it from the main repo page, or you can use the command line if you are on a VPS 
 
-`git clone https://github.com/Mstiekema/Yucibot.git` 
+`git clone https://github.com/Mstiekema/Yucibot.git .` 
