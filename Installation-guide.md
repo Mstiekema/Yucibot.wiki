@@ -6,7 +6,7 @@ You can make it wherever you want it to be, just don't lose track of it.
 ### Step 2: Install node.js
 Go to nodejs.org and follow the installing process. After you finish installing, open up your cmd, go to your project folder and type the following code to initialize node.js
 
-`npm init`
+`npm install`
 
 You can name the things whatever your want it to be. 
 
