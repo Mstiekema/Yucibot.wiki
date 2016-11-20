@@ -18,5 +18,8 @@ You can name the things whatever your want it to be.
 ### Step 4: Install npm modules
 After initializing node, type in the following code:
 
-`npm i tmi.js --save`
-`npm install bottleneck`
+`npm i tmi.js --save` 
+
+`npm install bottleneck` 
+
+`npm install cron` 
