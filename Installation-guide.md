@@ -23,3 +23,5 @@ After initializing node, type in the following code:
 `npm install bottleneck` 
 
 `npm install cron` 
+
+`npm install mkdirp`
