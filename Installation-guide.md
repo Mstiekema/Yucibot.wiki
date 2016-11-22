@@ -25,3 +25,11 @@ After initializing node, type in the following code:
 `npm install cron` 
 
 `npm install mkdirp`
+
+### Step 5: Change to config file
+Fill in your data and change the file name to config.js
+
+### Step 6: Run the bot
+Start the bot by typing 
+
+`node app.js`
