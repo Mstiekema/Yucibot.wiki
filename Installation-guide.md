@@ -26,6 +26,8 @@ After initializing node, type in the following code:
 
 `npm install mkdirp`
 
+`npm install require-dir`
+
 ### Step 5: Change to config file
 Fill in your data and change the file name to config.js
 
