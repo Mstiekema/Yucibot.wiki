@@ -9,27 +9,16 @@ You can download it from the main repo page, or you can use the command line if 
 `git clone https://github.com/Mstiekema/Yucibot.git .` 
 
 ### Step 3: Install node.js
-Go to nodejs.org and follow the installing process. After you finish installing, open up your cmd, go to your project folder and type the following code to initialize node.js
+Go to nodejs.org and follow the installing process. After you finish installing, open up your cmd, go to your project folder and type the following code to initialize node.js and it's packages
 
 `npm install`
 
 You can name the things whatever your want it to be. 
 
-### Step 4: Install npm modules
-After initializing node, type in the following code:
-
-`npm i tmi.js --save` 
-
-`npm install bottleneck` 
-
-`npm install cron` 
-
-`npm install mkdirp`
-
-### Step 5: Change to config file
+### Step 4: Change to config file
 Fill in your data and change the file name to config.js
 
-### Step 6: Run the bot
+### Step 5: Run the bot
 Start the bot by typing 
 
 `node app.js`
