@@ -13,7 +13,6 @@ Go to nodejs.org and follow the installing process. After you finish installing,
 
 `npm install`
 
-You can name the things whatever your want it to be. 
 
 ### Step 4: Change to config file
 Fill in your data and change the file name to config.js
