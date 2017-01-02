@@ -22,10 +22,10 @@ Go to nodejs.org and follow the installing process. After you finish installing,
 
 Go to https://dev.mysql.com/downloads/installer/ and download the installer. Go through the installation process and install the mysql-server
 
-### Step 4: Change to config file
+## Step 5: Change to config file
 Fill in your data and change the file name to config.js
 
-### Step 5: Run the bot
+## Step 6: Run the bot
 Start the bot by typing 
 
 `node app.js`
