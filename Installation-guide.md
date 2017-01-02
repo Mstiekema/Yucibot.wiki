@@ -17,8 +17,11 @@ Go to nodejs.org and follow the installing process. After you finish installing,
 ### Linux:
 
 `sudo apt-get install mysql-server `
+
 `mysql -root -p `
+
 `CREATE DATABSE yucibot `
+
 `exit`
 
 ### Windows:
