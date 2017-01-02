@@ -13,6 +13,15 @@ Go to nodejs.org and follow the installing process. After you finish installing,
 
 `npm install`
 
+### Step 4: Install mysql
+# Linux:
+
+`sudo apt-get install mysql-server'
+
+# Windows:
+
+Run
+
 
 ### Step 4: Change to config file
 Fill in your data and change the file name to config.js
