@@ -28,6 +28,12 @@ Go to nodejs.org and follow the installing process. After you finish installing,
 
 Go to https://dev.mysql.com/downloads/installer/ and download the installer. Go through the installation process and install the mysql-server
 
+`mysql -root -p `
+
+`CREATE DATABSE yucibot `
+
+`exit`
+
 ## Step 5: Installation
 
 Open the example.config.js file and fill in your data. Don't forget to change the file name to config.js. After this you should run the installation file 
