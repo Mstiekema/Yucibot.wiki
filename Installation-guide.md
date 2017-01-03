@@ -20,7 +20,7 @@ Go to nodejs.org and follow the installing process. After you finish installing,
 
 `mysql -root -p `
 
-`CREATE DATABSE yucibot `
+`CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci `
 
 `exit`
 
@@ -30,7 +30,7 @@ Go to https://dev.mysql.com/downloads/installer/ and download the installer. Go 
 
 `mysql -root -p `
 
-`CREATE DATABSE yucibot `
+`CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci `
 
 `exit`
 
