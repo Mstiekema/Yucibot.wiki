@@ -4,18 +4,17 @@
 You can make it wherever you want it to be, just don't lose track of it.
 
 ## Step 2: Fetch the repository
-You can download it from the main repo page, or you can use the command line if you are on a VPS 
+You can download it from the main repo page, or you can use the command line if you are on a VPS. Just make sure you put all the files into your project directory
 
 `git clone https://github.com/Mstiekema/Yucibot.git .` 
 
 ## Step 3: Install node.js
-Go to nodejs.org and follow the installing process. After you finish installing, open up your cmd, go to your project folder and type the following code to initialize node.js and it's packages
+Go to [Node.js](https://nodejs.org) website and follow the installation process. After you finish installing, open up your cmd, go to your project folder and type the following code to install all the npm packages.
 
 `npm install`
 
 ## Step 4: Install mysql
 ### Linux:
-
 ~~~~
 sudo apt-get install mysql-server
 mysql -root -p
@@ -24,8 +23,7 @@ exit
 ~~~~
 
 ### Windows:
-
-Go to https://dev.mysql.com/downloads/installer/ and download the installer. Go through the installation process and install the mysql-server
+Go to the [Mysql](https://dev.mysql.com/downloads/installer/) installation page and download the installer. Go through the installation process and install the mysql-server. If this doesn't work I recommend you to install [XAMPP](https://www.apachefriends.org/index.html)
 
 ~~~~
 mysql -root -p
