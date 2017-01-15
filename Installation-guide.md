@@ -16,23 +16,22 @@ Go to nodejs.org and follow the installing process. After you finish installing,
 ## Step 4: Install mysql
 ### Linux:
 
-`sudo apt-get install mysql-server `
-
-`mysql -root -p `
-
-`CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci `
-
-`exit`
+~~~~
+sudo apt-get install mysql-server
+mysql -root -p
+CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+exit
+~~~~
 
 ### Windows:
 
 Go to https://dev.mysql.com/downloads/installer/ and download the installer. Go through the installation process and install the mysql-server
 
-`mysql -root -p `
-
-`CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci `
-
-`exit`
+~~~~
+mysql -root -p
+CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+exit
+~~~~
 
 ## Step 5: Installation
 
