@@ -49,4 +49,5 @@ You can run the app with `node app.js` if you wanted to, but I've made the bot s
 ~~~~
 npm install pm2 -g
 pm2 start app.js --name="Yucibot"
+pm2 monit
 ~~~~
