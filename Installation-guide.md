@@ -17,8 +17,8 @@ Go to [Node.js](https://nodejs.org) website and follow the installation process.
 ### Linux:
 ~~~~
 sudo apt-get install mysql-server
-mysql -root -p
-CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+mysql -u root -p
+CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 exit
 ~~~~
 
@@ -26,8 +26,8 @@ exit
 Go to the [Mysql](https://dev.mysql.com/downloads/installer/) installation page and download the installer. Go through the installation process and install the mysql-server. If this doesn't work I recommend you to install [XAMPP](https://www.apachefriends.org/index.html)
 
 ~~~~
-mysql -root -p
-CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+mysql -u root -p
+CREATE DATABASE yucibot CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 exit
 ~~~~
 
